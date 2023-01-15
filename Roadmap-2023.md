@@ -2,3 +2,4 @@
 - replace swipe
 - refactor scraper
 - more languages
+- fix extension
