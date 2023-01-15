@@ -1,0 +1,4 @@
+- PWA
+- replace swipe
+- refactor scraper
+- more languages
