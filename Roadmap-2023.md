@@ -2,4 +2,4 @@
 - replace swipe
 - refactor scraper
 - more languages
-- fix extension
+- fix browser extension (v3 manifest)
