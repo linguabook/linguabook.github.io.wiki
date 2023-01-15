@@ -1,3 +1,4 @@
+- fix bugs
 - PWA
 - replace swipe
 - refactor scraper
